@@ -1,6 +1,6 @@
 # DiskSpaceFinder
 
-Show disc usage on MacOS.
+Show disk usage on MacOS.
 
 DiskSpaceFinder is a native macOS SwiftUI app for scanning a folder or volume, sorting disk usage by allocated size, and moving selected files or directories to the macOS Trash.
 
